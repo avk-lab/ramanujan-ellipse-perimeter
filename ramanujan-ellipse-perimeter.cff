@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "An improvement of Ramanujan's second formula for the perimeter of an ellipse"
+abstract: "Two correction terms added to Ramanujan's second approximation restore the limit 4a and the logarithmic term of the exact asymptotics. French original 2025; English version 2026."
+authors:
+  - family-names: "Van Kerckhoven"
+    given-names: "Alain"
+    orcid: "https://orcid.org/0009-0006-3750-380X"
+    website: "https://www.avk.org"
+date-released: "2026-11-29"
+version: "1.0"
+repository-code: "https://github.com/avk-lab/ramanujan-ellipse-perimeter"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - ellipse perimeter
+  - Ramanujan
+  - approximation
+  - elliptic integrals
