@@ -2,6 +2,10 @@
 
 **Alain Van Kerckhoven** (GitHub: avk-lab). French original: 23 July 2025. English version: 29 November 2026.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890501.svg)](https://doi.org/10.5281/zenodo.24890501)
+
+**How to cite.** Van Kerckhoven, A. (2026). *An improvement of Ramanujan's second formula for the perimeter of an ellipse*. Zenodo. https://doi.org/10.5281/zenodo.24890501
+
 Paper: [`paper/ramanujan-ellipse-perimeter.pdf`](paper/ramanujan-ellipse-perimeter.pdf) (5 pages).
 
 Ramanujan's second approximation of the perimeter of an ellipse with semi-axes a ≥ b,
