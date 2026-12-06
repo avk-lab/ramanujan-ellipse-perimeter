@@ -1,0 +1,30 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "An improvement of Ramanujan's second formula for the perimeter of an ellipse",
+  "creators": [
+    {
+      "name": "Van Kerckhoven, Alain",
+      "orcid": "0009-0006-3750-380X"
+    }
+  ],
+  "description": "<p>Two correction terms added to Ramanujan's second approximation of the perimeter of an ellipse restore the limit 4a and the logarithmic term of the exact asymptotics, without changing the series in h through h⁵. Paper, program and data.</p><p>French original: « Amélioration de la seconde formule de Ramanujan pour le périmètre d'une ellipse » (2025). English version: 2026.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ellipse perimeter",
+    "Ramanujan",
+    "approximation",
+    "elliptic integrals"
+  ],
+  "publication_date": "2026-11-29",
+  "language": "eng",
+  "notes": "Paper and data: CC BY 4.0. Code: MIT License.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/avk-lab/ramanujan-ellipse-perimeter",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
